@@ -1,0 +1,98 @@
+(footprint "BN43-202_T1_2T_1TCT_Yatik"
+	(version 20240108)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "T1 giris trafosu: Fair-Rite BN43-202 (ikiz delik, ~13.3 x 14 x 7.5 mm) yatik. Pad 1-2 primer (2 tur), 3-4-5 sekonder (1 tur orta uclu). Govde karta yapistirilir.")
+	(tags "transformer binocular BN43-202 MiniPA70")
+	(property "Reference" "REF**"
+		(at 0 -10.0 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BN43-202_T1_2T_1TCT_Yatik"
+		(at 0 10.0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -11.5 -8.5)
+		(end 11.5 8.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+	)
+	(fp_rect
+		(start -7 -7.5)
+		(end 7 7.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -6.7 -7)
+		(end 6.7 7)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill none)
+		(layer "F.Fab")
+	)
+	(fp_text user "BN43-202"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -9.5 -2.54)
+		(size 2.0 2.0)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at -9.5 2.54)
+		(size 2.0 2.0)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 9.5 -3.81)
+		(size 2.0 2.0)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at 9.5 0)
+		(size 2.0 2.0)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "5" thru_hole circle
+		(at 9.5 3.81)
+		(size 2.0 2.0)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+)

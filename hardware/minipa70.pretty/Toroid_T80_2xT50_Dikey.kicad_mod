@@ -1,0 +1,90 @@
+(footprint "Toroid_T80_2xT50_Dikey"
+	(version 20240108)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Dikey (kenar ustu) toroid icin ortak yer: Micrometals T80 (OD 20.2 mm, h 6.35 mm, sargiyla ~22 x 8.5 mm) veya iki adet T50 yapistirilmis (OD 12.7 mm, h 2x4.83 mm, sargiyla ~14 x 11 mm). Iki uc deligi 10.16 mm aralikli, 1.3 mm delik (1.0 mm emaye tel). Nuveyi silikon veya sicak tutkalla sabitleyin.")
+	(tags "toroid T80 T50 vertical dikey LPF MiniPA70")
+	(property "Reference" "REF**"
+		(at 0 -7.5 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Toroid_T80_2xT50_Dikey"
+		(at 0 7.5 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -12 -6)
+		(end 12 6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+	)
+	(fp_rect
+		(start -11.5 -5.6)
+		(end 11.5 5.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -11 -4.25)
+		(end 11 4.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.Fab")
+	)
+	(fp_rect
+		(start -7 -5.5)
+		(end 7 5.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill none)
+		(layer "F.Fab")
+	)
+	(fp_text user "T80 / 2xT50"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -5.08 0)
+		(size 2.5 2.5)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 2.5 2.5)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+	)
+)

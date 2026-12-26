@@ -1,0 +1,355 @@
+(footprint "BNC_DSTK22917_Dik"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "BNC disi, sag acili PCB panel tipi, direnc.net DSTK22917 (cizim: 5x O1.4, 8x8 mm kare, govde 10x12.1, M12x0.75)")
+	(tags "BNC coax right angle panel")
+	(property "Reference" ""
+		(at 0 -7.6 0)
+		(layer "F.SilkS")
+		(uuid "0b35bcc5-7e78-422b-9155-7dd1a1774527")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 12 0 0)
+		(layer "F.Fab")
+		(uuid "9f41a687-90a0-491b-b0ef-f325d2b1fc79")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4a764eb-d813-4a8b-a585-d13fcae91417")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4507283a-b3c4-4bd7-a4ac-530cf81ef0ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.5 -6.17)
+		(end 5.5 -6.17)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "630ed951-cde6-4d86-a252-41cf224214b2")
+	)
+	(fp_line
+		(start -5.5 6.17)
+		(end -5.5 -6.17)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3819df72-dd5f-4dd1-af29-40b3cb2bd2c3")
+	)
+	(fp_line
+		(start 5.5 -6.17)
+		(end 5.5 6.17)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5ad8542e-5f2e-4634-a533-b04c5c050d12")
+	)
+	(fp_line
+		(start 5.5 6.17)
+		(end -5.5 6.17)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "aa49c7b9-b4f2-4d31-90fd-0bf7465157f0")
+	)
+	(fp_line
+		(start 7 -8)
+		(end 7 8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "d55c6641-28e5-4eb5-aae1-fcbb601b6ec2")
+	)
+	(fp_line
+		(start -5.8 -6.45)
+		(end 7 -6.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "79682428-6f51-4ec1-9fa7-e7eab007d5dd")
+	)
+	(fp_line
+		(start -5.8 6.45)
+		(end -5.8 -6.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "32759f91-b2dc-41dd-935f-3e2f05778665")
+	)
+	(fp_line
+		(start 7 -6.45)
+		(end 7 6.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "2011cd51-eda5-4a3d-93c8-a016173a545e")
+	)
+	(fp_line
+		(start 7 6.45)
+		(end -5.8 6.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b6684ea1-02b9-4ee1-a229-6c806ee425b7")
+	)
+	(fp_line
+		(start -5 -6.05)
+		(end 5 -6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4d4fd8ad-cb3c-4730-9964-5a4225c44f63")
+	)
+	(fp_line
+		(start -5 6.05)
+		(end -5 -6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f44615e2-d77f-4741-9a35-9184adb16160")
+	)
+	(fp_line
+		(start 5 -6.05)
+		(end 5 6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4b587726-97d9-4e5e-b7c5-38ab9a25302d")
+	)
+	(fp_line
+		(start 5 -6.05)
+		(end 8.4 -6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ab15debd-0231-44c9-93cd-b29dccfd2f0f")
+	)
+	(fp_line
+		(start 5 6.05)
+		(end -5 6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "6556c0ef-564d-4fc6-90a0-c599286db041")
+	)
+	(fp_line
+		(start 5 6.05)
+		(end 5 -6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0186dac1-7237-4296-b9a4-c9278ed11dc9")
+	)
+	(fp_line
+		(start 8.4 -6.05)
+		(end 8.4 6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2c8788f0-9542-4c3d-919c-a9302688c046")
+	)
+	(fp_line
+		(start 8.4 -6)
+		(end 17.1 -6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5d2f0278-1c0e-46fd-aebf-753ecd2595de")
+	)
+	(fp_line
+		(start 8.4 6)
+		(end 8.4 -6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "387a732c-e0ff-4c62-98b7-b4d97f9c41ee")
+	)
+	(fp_line
+		(start 8.4 6.05)
+		(end 5 6.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4c93f349-ef55-4008-88fa-5ab7e6724d4b")
+	)
+	(fp_line
+		(start 17.1 -6)
+		(end 17.1 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1213789f-5f88-4910-819b-c1feee5951f1")
+	)
+	(fp_line
+		(start 17.1 -4.8)
+		(end 29 -4.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "47435c4a-7e3f-41b7-87be-21e14b16fb14")
+	)
+	(fp_line
+		(start 17.1 4.8)
+		(end 17.1 -4.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7aba4563-51a8-4109-9f25-8ef0bcd4daea")
+	)
+	(fp_line
+		(start 17.1 6)
+		(end 8.4 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "00cc9bbc-d871-459a-8097-4325ff5a1fc7")
+	)
+	(fp_line
+		(start 29 -4.8)
+		(end 29 4.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "71bc40d4-5cb3-44f5-b7c0-e8fa6f512910")
+	)
+	(fp_line
+		(start 29 4.8)
+		(end 17.1 4.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "09f8abd5-892f-4e71-b494-6feb0a28716e")
+	)
+	(fp_text user "kart kenari / panel ic yuzu +1,4 mm"
+		(at 7.3 -9 0)
+		(layer "Dwgs.User")
+		(uuid "89977c0b-9222-4b97-8416-f0412acb1561")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "0d42e5b3-6fb6-4550-9a98-74d897a48cbf")
+	)
+	(pad "2" thru_hole circle
+		(at -4 -4)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "165b13bc-324b-41e1-9f70-d95b15baa53b")
+	)
+	(pad "2" thru_hole circle
+		(at -4 4)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ed85b136-e39d-4099-a637-77aeadc0dfed")
+	)
+	(pad "2" thru_hole circle
+		(at 4 -4)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1957b6de-f9d9-4960-89e1-845964b46603")
+	)
+	(pad "2" thru_hole circle
+		(at 4 4)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "743b252b-f06d-44ee-a979-785f4c29d486")
+	)
+	(embedded_fonts no)
+)
