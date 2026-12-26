@@ -1,0 +1,15 @@
+F1 80m     sema    RL_min  24.9 dB | H2  64.6 dB | H3  72.1 dB | -3dB  5.10 MHz
+F1 80m     +yol C  RL_min  22.5 dB | H2  66.1 dB | H3  73.6 dB | -3dB  5.07 MHz
+F2 40m     sema    RL_min  24.8 dB | H2  63.4 dB | H3 100.5 dB | -3dB 10.19 MHz
+F2 40m     +yol C  RL_min  24.3 dB | H2  66.5 dB | H3 104.4 dB | -3dB 10.05 MHz
+F3 30/20m  sema    RL_min  33.2 dB | H2  59.0 dB | H3  69.1 dB | -3dB 16.84 MHz
+F3 30/20m  +yol C  RL_min  16.5 dB | H2  63.2 dB | H3  73.3 dB | -3dB 16.73 MHz
+F4 17/15m  sema    RL_min  31.7 dB | H2  64.8 dB | H3  68.0 dB | -3dB 26.52 MHz
+F4 17/15m  +yol C  RL_min  12.1 dB | H2  71.2 dB | H3  74.5 dB | -3dB 26.23 MHz
+F6 12/10m  sema    RL_min  27.2 dB | H2  65.1 dB | H3  67.0 dB | -3dB 38.46 MHz
+F6 12/10m  +yol C  RL_min   9.8 dB | H2  73.0 dB | H3  74.1 dB | -3dB 37.52 MHz
+
+Telafi: sont C'den tahmini yol C cikarilirsa (yol C gercekte %70 / %100 / %130 ise)
+F3 30/20m  yeni Cin 156 CA 304 CB 310 Cout 140 pF | %70: RL 34.9 H2 57.6 | %100: RL 33.2 H2 59.0 | %130: RL 24.5 H2 60.3
+F4 17/15m  yeni Cin 69 CA 209 CB 215 Cout 52 pF | %70: RL 25.8 H2 62.8 | %100: RL 31.7 H2 64.8 | %130: RL 20.1 H2 66.8
+F6 12/10m  yeni Cin 60 CA 174 CB 176 Cout 55 pF | %70: RL 19.4 H2 62.5 | %100: RL 27.2 H2 65.1 | %130: RL 18.5 H2 67.6

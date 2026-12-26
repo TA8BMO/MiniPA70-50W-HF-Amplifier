@@ -1,0 +1,169 @@
+MiniPA70 Rev2: alternatif A (~45-50 W, N=3) ve B (~65-70 W, N=4) hesaplari.
+
+Kullanim:  python -I rev2_hesap.py > REV2_HESAP_SONUC.txt
+lpf_v2.py ile ayni klasorde calisir (ABCD analizi ve optimizasyon oradan alinir).
+
+[V] = varsayim; olcumle dogrulanmali. Bu betik prototip olcumunun yerine gecmez.
+
+==========================================================================================
+1. GUC KATI: doyma ve hedef calisma noktasi (13,8 V, 2 x IRF540N)
+==========================================================================================
+N=3: Rdd 5.56 ohm, doyma: T2 57 W, konnektor ~51 W, Ipk/MOS 9.1 A. Nominal 45 W (0.5 dB geri)
+   FT8/CW tasiyici         : eta 0.58 [V], Pdc    87 W, Idc  6.4 A, isi tepe   37 W, ortalama   37 W, MOS basina tepe 18.3 W
+   FT8 ortalama (~%45 TX)  : eta 0.58 [V], Pdc    87 W, Idc  6.4 A, isi tepe   37 W, ortalama   16 W, MOS basina tepe 18.3 W
+   SSB (ortalama ~%25 PEP) : eta 0.40 [V], Pdc   126 W, Idc  9.3 A, isi tepe   76 W, ortalama   19 W, MOS basina tepe 37.9 W
+   Tj - Tsogutucu (yalitkan 0.4 K/W): 28 K -> Tj <= 110 C icin sogutucu <= 82 C
+   Tj - Tsogutucu (yalitkan 0.8 K/W): 36 K -> Tj <= 110 C icin sogutucu <= 74 C
+   Sogutucu Rsa (ic ortam 35 C, sogutucu <= 70 C): surekli tasiyici 0.88 K/W, FT8 ortalama 1.90 K/W
+N=4: Rdd 3.12 ohm, doyma: T2 92 W, konnektor ~82 W, Ipk/MOS 15.4 A. Nominal 65 W (1.0 dB geri)
+   FT8/CW tasiyici         : eta 0.55 [V], Pdc   133 W, Idc  9.8 A, isi tepe   60 W, ortalama   60 W, MOS basina tepe 29.8 W
+   FT8 ortalama (~%45 TX)  : eta 0.55 [V], Pdc   133 W, Idc  9.8 A, isi tepe   60 W, ortalama   27 W, MOS basina tepe 29.8 W
+   SSB (ortalama ~%25 PEP) : eta 0.40 [V], Pdc   182 W, Idc 13.4 A, isi tepe  109 W, ortalama   27 W, MOS basina tepe 54.7 W
+   Tj - Tsogutucu (yalitkan 0.4 K/W): 46 K -> Tj <= 110 C icin sogutucu <= 64 C
+   Tj - Tsogutucu (yalitkan 0.8 K/W): 58 K -> Tj <= 110 C icin sogutucu <= 52 C
+   Sogutucu Rsa (ic ortam 35 C, sogutucu <= 70 C): surekli tasiyici 0.56 K/W, FT8 ortalama 1.21 K/W
+
+==========================================================================================
+2. SURUS: gerekli giris gucu ve sabit kopru-T ekolayzer (QMX+ 5 W [V])
+==========================================================================================
+N=3, hedef 45 W: gate salinimi 1.30 V tepe/taraf, Ipk 8.5 A
+   Ekolayzer: Ra 143 ohm || C 150 pF; sont kol Rb 17.5 ohm + L 0.38 uH; 2 x 51 ohm
+    bant  Pgerek | ekol. 0 dB: teslim  oran  SWR | ekol.+3 dB:  oran  SWR | ekolayzersiz:  oran  SWR
+     80m   0.37W |          0.40W  1.06  1.0 |        0.53  1.0 |         12.90  1.5
+     40m   0.46W |          0.56W  1.20  1.1 |        0.60  1.0 |          9.89  1.8
+     30m   0.59W |          0.75W  1.27  1.1 |        0.64  1.1 |          7.45  2.1
+     20m   0.82W |          1.05W  1.27  1.2 |        0.64  1.1 |          5.08  2.3
+     17m   1.13W |          1.36W  1.20  1.3 |        0.60  1.2 |          3.60  2.5
+     15m   1.43W |          1.60W  1.12  1.4 |        0.56  1.2 |          2.81  2.6
+     12m   1.84W |          1.86W  1.01  1.5 |        0.51  1.2 |          2.15  2.7
+     10m   2.30W |          2.09W  0.91  1.7 |        0.45  1.3 |          1.70  2.7
+   Ekolayzer + yansima kaybi en fazla ~4.6 W (QMX+ 7 W'ta x1,4)
+   E serisi: Ra 150 ohm, C 150 pF, Rb 16.7, L 0.38 uH -> 7 W giri�te en kotu guc: 51R giris 3.87 W, 51R cikis 0.23 W, Ra 1.37 W, Rb 1.22 W
+N=4, hedef 65 W: gate salinimi 1.91 V tepe/taraf, Ipk 13.7 A
+   Ekolayzer: Ra 94 ohm || C 260 pF; sont kol Rb 26.7 ohm + L 0.65 uH; 2 x 51 ohm
+    bant  Pgerek | ekol. 0 dB: teslim  oran  SWR | ekol.+3 dB:  oran  SWR | ekolayzersiz:  oran  SWR
+     80m   0.70W |          0.75W  1.06  1.1 |        0.53  1.0 |          6.93  1.4
+     40m   0.86W |          1.07W  1.24  1.1 |        0.62  1.1 |          5.38  1.7
+     30m   1.09W |          1.42W  1.31  1.2 |        0.65  1.1 |          4.09  2.0
+     20m   1.52W |          1.88W  1.24  1.4 |        0.62  1.2 |          2.82  2.2
+     17m   2.07W |          2.27W  1.10  1.6 |        0.55  1.3 |          2.01  2.4
+     15m   2.60W |          2.52W  0.97  1.7 |        0.49  1.3 |          1.58  2.5
+     12m   3.35W |          2.76W  0.82  1.8 |        0.41  1.3 |          1.21  2.5
+     10m   4.18W |          2.95W  0.71  2.0 |        0.35  1.4 |          0.96  2.6
+   Ekolayzer + yansima kaybi en fazla ~4.3 W (QMX+ 7 W'ta x1,4)
+   E serisi: Ra 91 ohm, C 270 pF, Rb 27.5, L 0.68 uH -> 7 W giri�te en kotu guc: 51R giris 2.80 W, 51R cikis 0.14 W, Ra 1.61 W, Rb 1.48 W
+
+==========================================================================================
+3. LPF GRUPLAMA SECENEKLERI (eliptik; hedef RL>=20 dB, H2>=50 dB, H3-5>=60 dB)
+==========================================================================================
+
+G6 (mevcut, 6 filtre / 5 role)
+  grup (alt sinirlar)           RL  kayip    H2    H3    H4    H5 | MC%5:    RL    H2   H3+
+  3.5 MHz                     28.0   0.19  64.8  76.3  63.4  61.1 |      21.3  59.1  60.6
+  7 MHz                       28.0   0.18  65.0 110.8  65.2  60.2 |      20.1  58.0  59.7
+  10.1 MHz                    24.7   0.14  62.6  60.0  74.7  59.7 |      20.5  49.3  58.1
+  14 MHz                      32.5   0.14  65.0  59.8  65.7  59.2 |      25.0  57.9  58.6
+  18.068+21 MHz               31.4   0.24  65.0  68.0  60.9  59.8 |      20.9  58.6  59.3
+  24.89+28 MHz                28.0   0.23  65.0  67.0  61.2  60.4 |      20.3  58.8  60.0
+
+G5 (5 filtre / 4 role)
+  grup (alt sinirlar)           RL  kayip    H2    H3    H4    H5 | MC%5:    RL    H2   H3+
+  3.5 MHz                     28.0   0.19  64.8  76.3  63.4  61.1 |      21.3  59.1  60.6
+  7 MHz                       28.0   0.18  65.0 110.8  65.2  60.2 |      20.1  58.0  59.7
+  10.1+14 MHz                 33.2   0.29  59.1  69.1  61.7  60.5 |      19.4  45.6  60.1
+  18.068+21 MHz               31.4   0.24  65.0  68.0  60.9  59.8 |      20.9  58.6  59.3
+  24.89+28 MHz                28.0   0.23  65.0  67.0  61.2  60.4 |      20.3  58.8  60.0
+
+G5b (5 filtre / 4 role)
+  grup (alt sinirlar)           RL  kayip    H2    H3    H4    H5 | MC%5:    RL    H2   H3+
+  3.5 MHz                     28.0   0.19  64.8  76.3  63.4  61.1 |      21.3  59.1  60.6
+  7 MHz                       28.0   0.18  65.0 110.8  65.2  60.2 |      20.1  58.0  59.7
+  10.1 MHz                    24.7   0.14  62.6  60.0  74.7  59.7 |      20.5  49.3  58.1
+  14+18.068 MHz               27.8   0.24  55.6  71.7  61.1  59.2 |      19.9  47.2  58.8
+  21+24.89+28 MHz             28.0   0.32  51.4  67.8  61.7  60.8 |      19.2  45.1  60.3
+
+G5c (5 filtre / 4 role)
+  grup (alt sinirlar)           RL  kayip    H2    H3    H4    H5 | MC%5:    RL    H2   H3+
+  3.5 MHz                     28.0   0.19  64.8  76.3  63.4  61.1 |      21.3  59.1  60.6
+  7+10.1 MHz                  27.1   0.32  50.0  61.7  66.5  64.5 |      20.1  42.0  60.0
+  14 MHz                      32.5   0.14  65.0  59.8  65.7  59.2 |      25.0  57.9  58.6
+  18.068+21 MHz               31.4   0.24  65.0  68.0  60.9  59.8 |      20.9  58.6  59.3
+  24.89+28 MHz                28.0   0.23  65.0  67.0  61.2  60.4 |      20.3  58.8  60.0
+
+G4 (4 filtre / 3 role)
+  grup (alt sinirlar)           RL  kayip    H2    H3    H4    H5 | MC%5:    RL    H2   H3+
+  3.5 MHz                     28.0   0.19  64.8  76.3  63.4  61.1 |      21.3  59.1  60.6
+  7+10.1 MHz                  27.1   0.32  50.0  61.7  66.5  64.5 |      20.1  42.0  60.0
+  14+18.068 MHz               27.8   0.24  55.6  71.7  61.1  59.2 |      19.9  47.2  58.8
+  21+24.89+28 MHz             28.0   0.32  51.4  67.8  61.7  60.8 |      19.2  45.1  60.3
+
+==========================================================================================
+4. G5 (5 filtre / 4 role): DEGERLER, ZORLANMA, CEKIRDEK VE HAVA BOBINI SECENEKLERI (50 W / 70 W surekli)
+==========================================================================================
+dT = (P_mW / A_cm2)^0.833 (Micrometals); P = I^2 X / Q, Q = 150 toroid / 200 hava [V]. B: Amidon orani [V].
+Hedef: dT <= 40 K (Micrometals tasarim olcutu), B orani <= 1,0. '*' = tek katta sigmaz.
+
+[3.5 MHz] C1/C7 330+220p, C3/C5 820+220p, L1/L3 1.995 uH || 130p, L2 1.838 uH || 270p (-2)
+  50 W: sont C maks 57 Vrms / 1.43 Arms, notch C maks 0.42 Arms
+    L1/L3 67V 1.41A @3.8: T50 20T B2.28 dT53 | 2xT50 14T B1.61 dT35 | T68 19T B1.14 dT36 | T80 19T B1.17 dT27 | T106 12T B0.64 dT14 | T130 13T B0.55 dT11
+      hava: d8mm 34.2T L43mm 0.47W dT11 | d10mm 24.3T L30mm 0.47W dT12 | d12mm 18.7T L23mm 0.47W dT14
+    L2 65V 1.48A @3.8: T50 19T B2.29 dT53 | 2xT50 14T B1.62 dT35 | T68 18T B1.15 dT36 | T80 18T B1.18 dT27 | T106 12T B0.65 dT14 | T130 13T B0.55 dT12
+      hava: d8mm 31.8T L40mm 0.48W dT12 | d10mm 22.7T L28mm 0.48W dT13 | d12mm 17.5T L22mm 0.48W dT15
+  70 W: sont C maks 68 Vrms / 1.69 Arms, notch C maks 0.49 Arms
+    L1/L3 79V 1.67A @3.8: T50 20T B2.69 dT70 | 2xT50 14T B1.90 dT46 | T68 19T B1.34 dT47 | T80 19T B1.38 dT36 | T106 12T B0.76 dT19 | T130 13T B0.65 dT15
+      hava: d8mm 34.2T L43mm 0.66W dT14 | d10mm 24.3T L30mm 0.66W dT16 | d12mm 18.7T L23mm 0.66W dT18
+    L2 77V 1.75A @3.8: T50 19T B2.71 dT71 | 2xT50 14T B1.92 dT46 | T68 18T B1.35 dT48 | T80 18T B1.39 dT36 | T106 12T B0.77 dT19 | T130 13T B0.65 dT15
+      hava: d8mm 31.8T L40mm 0.67W dT16 | d10mm 22.7T L28mm 0.67W dT18 | d12mm 17.5T L22mm 0.67W dT19
+
+[7 MHz] C1/C7 100+68p, C3/C5 270+39p, L1/L3 1.557 uH || 36p, L2 1.532 uH || 82p (-2)
+  50 W: sont C maks 82 Vrms / 1.15 Arms, notch C maks 0.23 Arms
+    L1/L3 86V 1.22A @7.2: T50 18T B2.39 dT57 | 2xT50 13T B1.69 dT38 | T68 17T B1.19 dT39 | T80 17T B1.23 dT30 | T106 11T B0.67 dT16 | T130 12T B0.57 dT12
+      hava: d8mm 27.3T L34mm 0.52W dT14 | d10mm 19.6T L25mm 0.52W dT16 | d12mm 15.3T L19mm 0.52W dT18
+    L2 62V 0.90A @7.2: T50 18T B1.74 dT34 | 2xT50 13T B1.23 dT22 | T68 16T B0.87 dT23 | T80 17T B0.89 dT17 | T106 11T B0.49 dT9 | T130 12T B0.42 dT7
+      hava: d8mm 26.9T L34mm 0.28W dT9 | d10mm 19.4T L24mm 0.28W dT10 | d12mm 15.1T L19mm 0.28W dT10
+  70 W: sont C maks 97 Vrms / 1.36 Arms, notch C maks 0.27 Arms
+    L1/L3 102V 1.44A @7.2: T50 18T B2.83 dT76 | 2xT50 13T B2.00 dT50 | T68 17T B1.41 dT51 | T80 17T B1.45 dT39 | T106 11T B0.80 dT21 | T130 12T B0.68 dT17
+      hava: d8mm 27.3T L34mm 0.73W dT19 | d10mm 19.6T L25mm 0.73W dT21 | d12mm 15.3T L19mm 0.73W dT23
+    L2 74V 1.06A @7.2: T50 18T B2.06 dT45 | 2xT50 13T B1.46 dT29 | T68 16T B1.03 dT30 | T80 17T B1.06 dT23 | T106 11T B0.58 dT12 | T130 12T B0.50 dT10
+      hava: d8mm 26.9T L34mm 0.39W dT11 | d10mm 19.4T L24mm 0.39W dT13 | d12mm 15.1T L19mm 0.39W dT14
+
+[10.1+14 MHz] C1/C7 100+100p, C3/C5 270+56p, L1/L3 0.546 uH || 39p, L2 0.386 uH || 160p (-2)
+  50 W: sont C maks 60 Vrms / 1.75 Arms, notch C maks 1.10 Arms
+    L1/L3 80V 1.63A @14.35: T50 11T B2.56 dT69 | 2xT50 7T B1.81 dT45 | T68 10T B1.28 dT47 | T80 10T B1.31 dT35 | T106 6T B0.72 dT19 | T130 7T B0.61 dT15
+      hava: d8mm 11.1T L14mm 0.65W dT37 | d10mm 8.4T L11mm 0.65W dT39 | d12mm 6.9T L9mm 0.65W dT41
+    L2 76V 2.19A @14.35: T50 9T B2.90 dT85 | 2xT50 6T B2.05 dT56 | T68 8T B1.45 dT57 | T80 8T B1.49 dT44 | T106 5T B0.82 dT23 | T130 6T B0.70 dT18
+      hava: d8mm 8.4T L10mm 0.84W dT57 | d10mm 6.5T L8mm 0.84W dT60 | d12mm 5.4T L7mm 0.84W dT62
+  70 W: sont C maks 71 Vrms / 2.08 Arms, notch C maks 1.30 Arms
+    L1/L3 95V 1.93A @14.35: T50 11T B3.03 dT91 | 2xT50 7T B2.14 dT60 | T68 10T B1.51 dT62 | T80 10T B1.55 dT47 | T106 6T B0.85 dT25 | T130 7T B0.73 dT20
+      hava: d8mm 11.1T L14mm 0.91W dT48 | d10mm 8.4T L11mm 0.91W dT52 | d12mm 6.9T L9mm 0.91W dT54
+    L2 90V 2.60A @14.35: T50 9T B3.43 dT112 | 2xT50 6T B2.42 dT74 | T68 8T B1.71 dT76 | T80 8T B1.76 dT58 | T106 5T B0.97 dT30 | T130 6T B0.82 dT24
+      hava: d8mm 8.4T L10mm 1.17W dT75 | d10mm 6.5T L8mm 1.17W dT79 | d12mm 5.4T L7mm 1.17W dT82
+
+[18.068+21 MHz] C1/C7 56+56p, C3/C5 220+10p, L1/L3 0.331 uH || 30p, L2 0.302 uH || 62p (-6)
+  50 W: sont C maks 56 Vrms / 1.74 Arms, notch C maks 0.64 Arms
+    L1/L3 68V 1.53A @21.45: T50 9T B1.97 dT57 | 2xT50 6T B1.40 dT37 | T68 8T B0.99 dT39 | T80 9T B1.02 dT29 | T106 5T B0.57 dT15 | T130 6T B0.49 dT12
+      hava: d8mm 7.4T L9mm 0.52W dT42 | d10mm 5.8T L7mm 0.52W dT44 | d12mm 4.9T L6mm 0.52W dT45
+    L2 77V 1.88A @21.45: T50 9T B2.32 dT75 | 2xT50 6T B1.64 dT49 | T68 8T B1.17 dT51 | T80 8T B1.20 dT38 | T106 5T B0.67 dT20 | T130 6T B0.58 dT16
+      hava: d8mm 7.0T L9mm 0.72W dT58 | d10mm 5.5T L7mm 0.72W dT61 | d12mm 4.6T L6mm 0.72W dT62
+  70 W: sont C maks 66 Vrms / 2.06 Arms, notch C maks 0.76 Arms
+    L1/L3 81V 1.81A @21.45: T50 9T B2.34 dT75 | 2xT50 6T B1.65 dT49 | T68 8T B1.17 dT51 | T80 9T B1.20 dT39 | T106 5T B0.68 dT20 | T130 6T B0.58 dT16
+      hava: d8mm 7.4T L9mm 0.73W dT56 | d10mm 5.8T L7mm 0.73W dT59 | d12mm 4.9T L6mm 0.73W dT60
+    L2 91V 2.22A @21.45: T50 9T B2.75 dT99 | 2xT50 6T B1.94 dT65 | T68 8T B1.38 dT67 | T80 8T B1.41 dT51 | T106 5T B0.80 dT27 | T130 6T B0.68 dT22
+      hava: d8mm 7.0T L9mm 1.01W dT77 | d10mm 5.5T L7mm 1.01W dT81 | d12mm 4.6T L6mm 1.01W dT82
+
+[24.89+28 MHz] C1/C7 100+10p, C3/C5 180+12p, L1/L3 0.204 uH || 27p, L2 0.145 uH || 68p (-6)
+  50 W: sont C maks 50 Vrms / 1.69 Arms, notch C maks 0.67 Arms
+    L1/L3 68V 1.78A @29.7: T50 7T B2.22 dT65 | 2xT50 5T B1.57 dT42 | T68 7T B1.12 dT44 | T80 7T B1.14 dT33 | T106 4T B0.64 dT18 | T130 5T B0.55 dT14
+      hava: d8mm 5.2T L7mm 0.60W dT64 | d10mm 4.2T L5mm 0.60W dT66 | d12mm 3.6T L4mm 0.60W dT67
+    L2 53V 1.95A @29.7: T50 6T B2.06 dT57 | 2xT50 4T B1.45 dT37 | T68 6T B1.03 dT38 | T80 6T B1.06 dT29 | T106 4T B0.60 dT15 | T130 4T B0.51 dT12
+      hava: d8mm 4.1T L5mm 0.52W dT69 | d10mm 3.3T L4mm 0.52W dT70 | d12mm 2.9T L4mm 0.52W dT70
+  70 W: sont C maks 60 Vrms / 2.00 Arms, notch C maks 0.79 Arms
+    L1/L3 80V 2.11A @29.7: T50 7T B2.63 dT86 | 2xT50 5T B1.86 dT56 | T68 7T B1.32 dT58 | T80 7T B1.35 dT44 | T106 4T B0.76 dT23 | T130 5T B0.65 dT19
+      hava: d8mm 5.2T L7mm 0.85W dT85 | d10mm 4.2T L5mm 0.85W dT88 | d12mm 3.6T L4mm 0.85W dT88
+    L2 63V 2.31A @29.7: T50 6T B2.43 dT75 | 2xT50 4T B1.72 dT49 | T68 6T B1.22 dT51 | T80 6T B1.25 dT39 | T106 4T B0.70 dT20 | T130 4T B0.60 dT16
+      hava: d8mm 4.1T L5mm 0.72W dT91 | d10mm 3.3T L4mm 0.72W dT93 | d12mm 2.9T L4mm 0.72W dT93
+
+==========================================================================================
+5. ROLE KONTAK AKIMI (G5V-2: 2 A tasima [V])
+  50 W: hat 1.00 A rms; SWR 2,5 (|G| 0,43) en kotu 1.43 A; SWR 3 1.50 A
+  70 W: hat 1.18 A rms; SWR 2,5 (|G| 0,43) en kotu 1.69 A; SWR 3 1.77 A
