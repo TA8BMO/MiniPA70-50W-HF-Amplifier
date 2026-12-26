@@ -97,7 +97,7 @@ that are not sold there come with the PCB assembly.
 ```mermaid
 flowchart TB
     RIG["QMX+ · ~5 W"] -->|BNC| K1{{"K1 bypass relay"}}
-    K1 -->|RX: straight through| K2
+    K1 -->|RX, straight through| K2
     K1 -->|TX| EQ["Bridged-T equalizer + 3 dB pad (K3)"]
     EQ --> T1["T1 input transformer · BN43-202"]
     T1 --> PA["2 × IRF540N push-pull · class AB"]
