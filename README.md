@@ -95,17 +95,22 @@ that are not sold there come with the PCB assembly.
 ## Block diagram
 
 ```mermaid
-flowchart LR
-    RIG["QMX+<br/>~5 W"] -->|BNC| K1{{"K1<br/>bypass"}}
-    K1 -->|RX| K2
-    K1 -->|TX| EQ["Bridged-T<br/>equalizer"] --> PAD["3 dB pad<br/>(K3)"] --> T1["T1<br/>BN43-202"]
-    T1 --> PA["2 × IRF540N<br/>push-pull"] --> T2["T2<br/>1:3"]
-    T2 --> LPF["LPF bank<br/>5 filters · K5–K8"] --> FIX["Fixed<br/>36 MHz LPF"] --> CPL["SWR coupler<br/>T3/T4"] --> K2{{"K2<br/>bypass"}}
-    K2 -->|BNC| ATU["ATU-100 /<br/>antenna"]
-    BIAS["BD139<br/>thermal bias"] -.-> PA
-    CPL -.->|FWD / REF| MCU["Arduino Nano<br/>+ OLED"]
-    SENSE["RF sense /<br/>PTT"] -.-> MCU
-    MCU -.->|relays, bias enable| K1 & K2 & LPF
+flowchart TB
+    RIG["QMX+ · ~5 W"] -->|BNC| K1{{"K1 bypass relay"}}
+    K1 -->|RX: straight through| K2
+    K1 -->|TX| EQ["Bridged-T equalizer + 3 dB pad (K3)"]
+    EQ --> T1["T1 input transformer · BN43-202"]
+    T1 --> PA["2 × IRF540N push-pull · class AB"]
+    BIAS["BD139 thermal bias"] -.-> PA
+    PA --> T2["T2 output transformer · 1 : 3"]
+    T2 --> LPF["LPF bank · 5 elliptic filters · K5–K8"]
+    LPF --> FIX["Fixed 36 MHz low-pass"]
+    FIX --> CPL["SWR coupler · T3 / T4"]
+    CPL --> K2{{"K2 bypass relay"}}
+    K2 -->|BNC| ATU["ATU-100 / antenna"]
+    CPL -.->|FWD / REF| MCU["Arduino Nano + OLED"]
+    SENSE["RF sense / PTT"] -.-> MCU
+    MCU -.->|band relays · bias enable · protection| LPF
 ```
 
 ## How it works
