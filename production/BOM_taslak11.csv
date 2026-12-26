@@ -1,0 +1,165 @@
+﻿Adet;Deger;Ozellik;Kilif;Montaj;Referanslar
+4;100n;X7R en az 100 V;C_1206_3216Metric;SMD dizgi;C1 C4 C5 C7
+19;100n;X7R 50 V;C_0805_2012Metric;SMD dizgi;C2 C6 C9 C14 C22 C23 C25 C26 C27 C28 C29 C30 C31 C35 C36 C37 C38 C39 C41
+1;100n DC blok A1;X7R en az 100 V;C_1206_3216Metric;SMD dizgi;C3
+2;4.7p;C0G/NP0 50 V %5;C_0805_2012Metric;SMD dizgi;C8 C34
+1;100n DC blok B1;X7R en az 100 V;C_1206_3216Metric;SMD dizgi;C11
+2;10n;X7R 50 V;C_0805_2012Metric;SMD dizgi;C20 C21
+1;330n;X7R 50 V;C_0805_2012Metric;SMD dizgi;C24
+1;10u 10V X5R (TL431);X5R en az 10 V;C_0805_2012Metric;SMD dizgi;C32
+1;1n;X7R 50 V;C_0805_2012Metric;SMD dizgi;C33
+2;1n C0G PTT RF baypas;C0G/NP0 50 V %5;C_0805_2012Metric;SMD dizgi;C42 C43
+1;10n FWD_ADC suzgec;X7R 50 V;C_0805_2012Metric;SMD dizgi;C44
+1;10n REV_ADC suzgec;X7R 50 V;C_0805_2012Metric;SMD dizgi;C45
+1;100n 100V X7R T2_CT;X7R en az 100 V;C_1206_3216Metric;SMD dizgi;C46
+1;1u 100V X7R T2_CT;X7R en az 100 V;C_1206_3216Metric;SMD dizgi;C47
+1;10n Q10 baz;X7R 50 V;C_0805_2012Metric;SMD dizgi;C48
+1;100n I_SENSE suzgec;X7R 50 V;C_0805_2012Metric;SMD dizgi;C50
+2;470p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C101 C107
+2;68p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C102 C601
+2;1n;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C103 C105
+2;33p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C104 C106
+2;47p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C108 C202
+2;130p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C111 C113
+1;270p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C112
+3;100p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C201 C304 C306
+6;220p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C203 C205 C303 C305 C403 C405
+3;82p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C204 C206 CF1
+2;120p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C207 C301
+2;15p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C208 C408
+2;36p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C211 C213
+1;82p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C212
+5;56p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C302 C401 C407 C607 CF4
+2;150p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C307 CF2
+2;12p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C308 CF3
+2;39p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C311 C313
+1;160p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C312
+1;27p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C402
+2;4p7;C0G/NP0, en az 500 V, +-0,25 pF (C), 1210. Bulunamazsa DNP birakilabilir (dugumun %2-5'i);C_1210_3225Metric;SMD dizgi;C404 C406
+2;30p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C411 C413
+1;62p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C412
+2;6p8;C0G/NP0, en az 500 V, +-0,25 pF (C), 1210. Bulunamazsa DNP birakilabilir (dugumun %2-5'i);C_1210_3225Metric;SMD dizgi;C602 C608
+2;180p;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C603 C605
+2;5p6;C0G/NP0, en az 500 V, +-0,25 pF (C), 1210. Bulunamazsa DNP birakilabilir (dugumun %2-5'i);C_1210_3225Metric;SMD dizgi;C604 C606
+2;27p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C611 C613
+1;68p notch;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;C612
+1;DNP giris kompanzasyon (~120-150p);C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;CC1
+1;150p C0G 500V;C0G/NP0, en az 500 V (630 V tercih), %5, 1210. 50 V KULLANILAMAZ;C_1210_3225Metric;SMD dizgi;CE1
+1;1N4148W ters koruma;;D_SOD-123;SMD dizgi;D5
+1;1N4148W RF det;;D_SOD-123;SMD dizgi;D9
+1;SMCJ16CA;;D_SMC;SMD dizgi;D14
+2;BAT54WS;;D_SOD-323;SMD dizgi;D15 D16
+1;BAT54WS FAULT kilidi;;D_SOD-323;SMD dizgi;D17
+1;1N4148W RF det katlayici;;D_SOD-123;SMD dizgi;D18
+1;MMSZ5231B 5V1 RF_DET kirpma;;D_SOD-123;SMD dizgi;D19
+1;1N5819HW L7805 ters besleme korumasi (cikis->giris);;D_SOD-123;SMD dizgi;D20
+1;10u 25V;"Elektrolitik; gerilim ve ozellik degerde yazili";CP_Elec_5x5.4;SMD dizgi;EC1
+1;100u 35V;"Elektrolitik; gerilim ve ozellik degerde yazili";CP_Elec_8x10;SMD dizgi;EC2
+1;22u 16V soft-start;"Elektrolitik; gerilim ve ozellik degerde yazili";CP_Elec_6.3x7.7;SMD dizgi;EC4
+1;100u 10V;"Elektrolitik; gerilim ve ozellik degerde yazili";CP_Elec_6.3x7.7;SMD dizgi;EC5
+1;BC807 PNP bias besleme (SOT-23);;SOT-23;SMD dizgi;Q1
+1;BC847 RF varlik;;SOT-23;SMD dizgi;Q11
+1;1k (Q1 RX'te kapali, A2);%1 0,125 W;R_0805_2012Metric;SMD dizgi;R1
+19;10k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R2 R36 R38 R43 R47 R48 R49 R50 R51 R53 R56 R59 R62 R63 R64 R65 R69 R72 R74
+1;10k bias A1;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R3
+2;150R 2512 2W;%1 (ya da %5), 2 W anma 2512 (A7: ~0,6-0,8 W harciyor);R_2512_6332Metric;SMD dizgi;R4 R5
+1;30R 2512 1W (R6/B paralel = 15R);%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R6
+1;30R 2512 1W;%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R6B
+1;910R;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R7
+6;1k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R8 R29 R42 R44 R52 R55
+1;620R 2512 1W (R13/B paralel);%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R13
+1;620R 2512 1W;%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R13B
+1;36R 2512 1W (R14/B paralel);%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R14
+1;36R 2512 1W;%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R14B
+2;300R 2512 1W;%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R15 RE3B
+2;2R2 2512 1W;%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;R19 R21
+4;100k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R23 R30 R32 R79
+1;10k bias B1;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R25
+1;330R;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R27
+1;5k6;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R28
+1;47R;%1 0,25 W;R_1206_3216Metric;SMD dizgi;R34
+2;22k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R35 R76
+3;4k7;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R37 R54 R70
+2;51R;%1 0,25 W;R_1206_3216Metric;SMD dizgi;R39 R40
+1;18k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R41
+1;5m 3W 2512 (Isabellenhutte);4 uclu 5 mOhm %1 3 W (Kelvin);R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm;SMD dizgi;R45
+1;51k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R46
+1;9k1;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R57
+1;13k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R58
+1;0R (5V ayrimi);%1 0,125 W;R_0805_2012Metric;SMD dizgi;R66
+1;4k7 I2C SCL cekme;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R67
+1;4k7 I2C SDA cekme;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R68
+1;15k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R71
+1;12k SWR orani;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R73
+1;1M ofset;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R75
+1;47k;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R77
+1;82k (NTC kopma bolucusu);%1 0,125 W;R_0805_2012Metric;SMD dizgi;R78
+2;0R (sec: Vgs@100mA + 0.25V);%1 0,125 W;R_0805_2012Metric;SMD dizgi;R80 R81
+1;1k I_SENSE suzgec;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R82
+1;10k SR_LATCH asagi cekme;%1 0,125 W;R_0805_2012Metric;SMD dizgi;R83
+1;200R 2512 2W (RE1/B/C/D paralel = 50R);%1 (ya da %5), 2 W anma 2512 (A7: ~0,6-0,8 W harciyor);R_2512_6332Metric;SMD dizgi;RE1
+3;200R 2512 2W;%1 (ya da %5), 2 W anma 2512 (A7: ~0,6-0,8 W harciyor);R_2512_6332Metric;SMD dizgi;RE1B RE1C RE1D
+1;51R 2512 1W;%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;RE2
+1;300R 2512 1W (RE3/B paralel = 150R Ra);%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;RE3
+1;33R 2512 1W (RE4/B paralel = 16.5R Rb);%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;RE4
+1;33R 2512 1W;%1 (ya da %5), 1 W 2512, kalin film;R_2512_6332Metric;SMD dizgi;RE4B
+1;PC817 PTT uc (toprak);;SMDIP-4_W7.62mm;SMD dizgi;U1
+1;INA180A1 (20 V/V) -> 0.1 V/A;INA180A1IDBVR (20 V/V). A2/A3/A4 DEGIL: asiri akim esigi buna gore (sembol adi A2, deger A1);SOT-23-5;SMD dizgi;U2
+1;PC817 PTT halka (+V);;SMDIP-4_W7.62mm;SMD dizgi;U3
+1;74AHC1G08 bias kilidi;;SOT-23-5;SMD dizgi;U5
+1;ULN2803A role/fan;;SOIC-18W_7.5x11.6mm_P1.27mm;SMD dizgi;U6
+1;74HC595;;SOIC-16_3.9x9.9mm_P1.27mm;SMD dizgi;U8
+1;LM339 (4.: NTC kopma);;SOIC-14_3.9x8.7mm_P1.27mm;SMD dizgi;U9
+1;TL431 2.5V ref;"TL431 SOT-23: ped 3 = ANOT olan tip (ornek TL431AIDBZR); pin sirasi ureticiye gore degisir";SOT-23;SMD dizgi;U10
+1;74AC74 (÷4, 30 MHz icin AC sart);;SOIC-14_3.9x8.7mm_P1.27mm;SMD dizgi;U11
+1;74HC74 (÷2);;SOIC-14_3.9x8.7mm_P1.27mm;SMD dizgi;U12
+1;74LVC1G17 Schmitt (frekans sayici);;SOT-23-5;SMD dizgi;U13
+1;74AHC1G08 595 latch kilidi (RF varken);;SOT-23-5;SMD dizgi;U15
+1;Arduino Nano v3 (soket);;Arduino_Nano;THT dizgi;A1
+1;1N5711 FWD;;D_DO-35_SOD27_P7.62mm_Horizontal;THT dizgi;D11
+1;1N5711 REV;;D_DO-35_SOD27_P7.62mm_Horizontal;THT dizgi;D12
+1;6A10 ters kutup (sigorta attirir);;D_P600_R-6_P12.70mm_Horizontal;THT dizgi;D13
+1;1000u 25V low-ESR (>=2A dalgalanma);"Elektrolitik; gerilim ve ozellik degerde yazili";CP_Radial_D10.0mm_P5.00mm;THT dizgi;EC3
+1;15A ATO;"15 A ATO bicak sigorta (kutusu Littelfuse/Pudenz 2 pin); kaynak kisa devre akimi >= 60 A olmali";Fuseholder_Blade_ATO_Littelfuse_Pudenz_2_Pin;THT dizgi;F1
+1;L7808 bias (yalniz TX);;TO-220-3_Vertical;THT dizgi;IC1
+1;L7805 surekli 5V (MCU);;TO-220-3_Vertical;THT dizgi;IC2
+1;13.8V IN XT60PW-F (PCB 90 derece, disi);AMASS XT60PW-F: 90 derece PCB tipi, DISI (kablodaki erkek XT60 buna takilir). Erkek (-M) TAKILMAZ: ayna footprint, kutup ters olur;XT60PW-F_Giris;THT dizgi;J3
+1;PTT 3.5mm disi jak (uc=PTT_T, halka=PTT_R, govde=GND);"CUI SJ1-3523N, 3,5 mm stereo, yatay PCB (footprint bu parcaya gore; muadil sorulmadan kullanilmaz)";Jack_3.5mm_PTT_TRS;THT dizgi;J4
+1;FAN 12V;;JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical;THT dizgi;J6
+1;NTC 10k B3950 sogutucu;;JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical;THT dizgi;J7
+1;OLED 0.96 SSD1306 (GND VCC SCL SDA, dogrula);;JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical;THT dizgi;J8
+1;BUTONLAR (panel): 1 BTN_ADC 2 SW2_R 3 SW3_R 4 GND;;JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical;THT dizgi;J9
+1;G5V-2 12V giris;Omron G5V-2-DC12 ya da pin uyumlu 12 V DPDT (muadil kullaniciya sorulacak);Relay_DPDT_Omron_G5V-2;THT dizgi;K1
+1;G5V-2 12V cikis (kutuplar paralel);Omron G5V-2-DC12 ya da pin uyumlu 12 V DPDT (muadil kullaniciya sorulacak);Relay_DPDT_Omron_G5V-2;THT dizgi;K2
+1;G5V-2 12V 3dB ped;Omron G5V-2-DC12 ya da pin uyumlu 12 V DPDT (muadil kullaniciya sorulacak);Relay_DPDT_Omron_G5V-2;THT dizgi;K3
+1;G5V-2 LPF 80m;Omron G5V-2-DC12 ya da pin uyumlu 12 V DPDT (muadil kullaniciya sorulacak);Relay_DPDT_Omron_G5V-2;THT dizgi;K5
+1;G5V-2 LPF 40m;Omron G5V-2-DC12 ya da pin uyumlu 12 V DPDT (muadil kullaniciya sorulacak);Relay_DPDT_Omron_G5V-2;THT dizgi;K6
+1;G5V-2 LPF 30/20m;Omron G5V-2-DC12 ya da pin uyumlu 12 V DPDT (muadil kullaniciya sorulacak);Relay_DPDT_Omron_G5V-2;THT dizgi;K7
+1;G5V-2 LPF 17/15m (enerjisiz: 12/10m);Omron G5V-2-DC12 ya da pin uyumlu 12 V DPDT (muadil kullaniciya sorulacak);Relay_DPDT_Omron_G5V-2;THT dizgi;K8
+1;BC547 bias anahtar;;TO-92_Inline;THT dizgi;Q8
+1;BC547 bias bosaltma;;TO-92_Inline;THT dizgi;Q10
+1;10k trimmer A1;;Potentiometer_Bourns_3296W_Vertical;THT dizgi;VR1
+1;10k trimmer B1;;Potentiometer_Bourns_3296W_Vertical;THT dizgi;VR3
+1;besleme soku ~0.5-1uH: 2xT50-2 veya T80-2, ~10T 1.0mm tel (DC 6.4A);;Toroid_T80_2xT50_Dikey;Elle (sarim);L1
+2;1.995uH: 2xT50-2 14T / T80-2 19T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L101 L103
+1;1.838uH: 2xT50-2 14T / T80-2 18T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L102
+2;1.557uH: 2xT50-2 13T / T80-2 17T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L201 L203
+1;1.532uH: 2xT50-2 13T / T80-2 17T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L202
+2;0.546uH: 2xT50-2 7T / T80-2 10T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L301 L303
+1;0.386uH: 2xT50-2 6T / T80-2 8T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L302
+2;0.331uH: 2xT50-6 6T / T80-6 9T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L401 L403
+1;0.302uH: 2xT50-6 6T / T80-6 8T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L402
+2;0.204uH: 2xT50-6 5T / T80-6 7T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L601 L603
+1;0.145uH: 2xT50-6 4T / T80-6 6T;;Toroid_T80_2xT50_Dikey;Elle (sarim);L602
+1;0R kopru (veya 150-180nH, VNA ile);;HavaBobini_P12.7_2Pin;Elle (sarim);LC1
+1;0.38uH hava bobini (VNA ile);;HavaBobini_P12.7_2Pin;Elle (sarim);LE1
+2;324n: T50-6 9T 0.8mm (sabit LPF);;Toroid_T50_Dikey_2Pin;Elle (sarim);LF1 LF2
+1;T1 giris 2T : 1T CT, BN43-202;;BN43-202_T1_2T_1TCT_Yatik;Elle (sarim);T1
+1;T2 cikis 1T CT : 3T (N=3), 2x2 FT82-43 veya eski T2;;T2_Binokuler_2x2_FT82_Yatik;Elle (sarim);T2
+1;akim trafosu FT82-43 1T hat:48T;;FT82_Dikey_Kuplor_4Pin;Elle (sarim);T3
+1;gerilim trafosu FT82-43 48T:1T;;FT82_Dikey_Kuplor_4Pin;Elle (sarim);T4
+1;IRF540N A1;;TO-220-3_Horizontal_TabUp;Elle (kutu);Q4
+1;IRF540N B1;;TO-220-3_Horizontal_TabUp;Elle (kutu);Q6
+1;BD139 sogutucuda (Vbe carpani);;TO-126-3_Horizontal_TabUp;Elle (kutu);Q9
+1;RF IN (QMX+) BNC disi dik aci PCB panel (direnc.net DSTK22917);"direnc.net DSTK22917 BNC disi sag acili PCB panel (kullanici temin eder; pul ve somun DAHIL DEGIL, M12x0.75 somun + pul ayrica)";BNC_DSTK22917_Dik;Elle (yerel parca);J1
+1;RF OUT (ATU-100) BNC disi dik aci PCB panel (direnc.net DSTK22917);"direnc.net DSTK22917 BNC disi sag acili PCB panel (kullanici temin eder; pul ve somun DAHIL DEGIL, M12x0.75 somun + pul ayrica)";BNC_DSTK22917_Dik;Elle (yerel parca);J2
