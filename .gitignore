@@ -1,0 +1,27 @@
+# KiCad temporary and local files
+*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.bak
+\#auto_saved_files#
+
+# Python
+__pycache__/
+*.pyc
+
+# Freerouting / Specctra temporary files
+*.dsn
+*.ses
+*.rules
+freerouting.log
+
+# Generated reports
+drc_rapor.json
+erc_rapor.json
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
